@@ -1,0 +1,15 @@
+node_modules/
+*.fcbak
+*.sqlite*
+*.db*
+.env*
+.cloudcli*/
+.claude/
+.codex/
+cloudcli-backup.json
+project-map.json
+*.pem
+*.key
+*.log
+cloudcli-custom-build-*/
+cloudcli-custom-rollback-*/

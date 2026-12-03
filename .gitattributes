@@ -1,0 +1,6 @@
+*.mjs text eol=lf
+*.sh text eol=lf
+vendor/** -text
+patches/auth/** -text
+patches/device/** -text
+patches/zh/** -text

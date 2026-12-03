@@ -1,0 +1,14 @@
+{
+  "name": "cloudcli-backup-plugin",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CloudCLI 项目/对话历史加密备份恢复（Oracle 存储）",
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "tar": "^7.4.3"
+  },
+  "allowScripts": {
+    "better-sqlite3": true
+  }
+}

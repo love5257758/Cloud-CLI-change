@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CloudCLI · Device</title>
+  <link rel="stylesheet" href="/__cloudcli_device/device.css">
+  <script type="module" src="/__cloudcli_device/client.mjs"></script>
+</head>
+<body>
+  <main id="cloudcli-device-pair" class="device-pair">
+    <h1>CloudCLI</h1>
+    <p id="device-message" role="status">Checking device access…</p>
+    <form hidden>
+      <label for="device-code">Device code</label>
+      <input id="device-code" maxlength="23" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+      <button type="submit">Authorize device</button>
+    </form>
+    <button type="button" id="device-retry" hidden>Retry</button>
+  </main>
+</body>
+</html>

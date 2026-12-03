@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { margin: 0; background: Canvas; color: CanvasText; }
+.device-pair { max-width: 28rem; margin: 14vh auto; padding: 1.25rem; }
+.device-pair form { display: grid; gap: .75rem; }
+.device-pair form[hidden] { display: none; }
+.device-pair input, .device-pair button { font: inherit; padding: .75rem; border-radius: .5rem; border: 1px solid GrayText; }
+.device-pair button { cursor: pointer; }

@@ -1,0 +1,12 @@
+{
+  "name": "cloudcli-backup",
+  "displayName": "备份恢复",
+  "version": "1.0.0",
+  "description": "把 CloudCLI 项目与对话历史加密备份到自建服务器，新电脑一键恢复",
+  "author": "cww",
+  "type": "module",
+  "slot": "tab",
+  "entry": "index.js",
+  "server": "server/index.mjs",
+  "permissions": ["fs", "network"]
+}

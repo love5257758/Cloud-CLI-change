@@ -1,0 +1,11 @@
+{
+  "dist/index.html": "94a3b095712c8d40906075fd5f3e4f12e4acfd6e917e4154cddf3e0f261381a6",
+  "dist-server/server/index.js": "d40cfb03384133e9b60d4fe544d238660f20f30d4df99ee315ed13106b0009d7",
+  "dist-server/server/shared/utils.js": "627f1749cf39028b277aa7047745fa629d5cc78845c4aa628c01436edeb48433",
+  "dist-server/server/modules/browser-use/browser-use-mcp.routes.js": "96693cce3a16146132acd702842af5ab1621bd27a914c7506fbc28ccc2879df0",
+  "dist-server/server/modules/auth/auth.middleware.js": "a218ca358c600419abb4c3414815e4d0aab27bfd15a91936c72f9d2049819d92",
+  "dist-server/server/modules/websocket/services/websocket-server.service.js": "666e14352c2bebc932c91c3f80a6b3b5b30a3f1b208c29d3f53af366301c15a4",
+  "dist-server/server/modules/providers/list/codex/codex-auth.provider.js": "f87ae5e6b491d31a3913e57aa5e95460376d74b8367585d6dac21b2130c57419",
+  "dist-server/server/modules/providers/services/session-synchronizer.service.js": "e7ea2312cbbdb6a1a9cb1328291a095782e22a2255bb7a7854a5d8bb932f22f2",
+  "dist-server/server/modules/providers/services/sessions-watcher.service.js": "2e4448d2522f56cbe409cffe770ac183baff7660c9a279e0d187c0a204ced328"
+}
